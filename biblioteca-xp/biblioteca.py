@@ -1,0 +1,2 @@
+class biblioteca:
+    pass
